@@ -1,0 +1,4 @@
+part_id,length_mm,width_mm,thickness_mm,temp_c,vibration_level,shim_gap_mm
+1,120.3,80.2,5.4,23,0.02,0.50
+2,121.1,79.9,5.3,22,0.03,0.55
+3,119.8,80.5,5.5,24,0.01,0.48
